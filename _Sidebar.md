@@ -1,0 +1,5 @@
+* [Übungsblatt 4 zur Kanalcodierung](https://github.com/hossfeld/Codierung/blob/master/Blatt4-Kanalcodierung.pdf)
+* [Hamming(7,4) Code: Excel Spreadsheet](https://github.com/hossfeld/Codierung/raw/master/hammingCode.xlsx)
+* [Blockparität: Excel Spreadsheet](https://github.com/hossfeld/Codierung/raw/master/blockparity.xlsx)
+* [Download Matlab Live Hamming-Code](https://github.com/hossfeld/Codierung/raw/master/runHamming2.mlx)
+* [HTML Ausgabe des Matlab Live Skript zu Hamming-Codes](https://cdn.rawgit.com/hossfeld/Codierung/master/runHamming2.html)
